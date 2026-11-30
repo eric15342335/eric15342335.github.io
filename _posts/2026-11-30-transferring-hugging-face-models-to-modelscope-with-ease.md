@@ -5,7 +5,7 @@ date: 2026-11-30 20:00:00 +08:00
 categories: blog
 ---
 
-> 🤖 AI disclaimer: this post was written by Claude Opus 5.5.
+> 🤖 AI disclaimer: this post was written by Claude Opus 5.5 and Gemini 4 Neon.
 
 I wanted a copy of a [Hugging Face][hf] model on [ModelScope][modelscope]. Normally I'd download it to my laptop and upload it again, but with tens of gigabytes of weights, that pushes everything through my home connection twice and means leaving the laptop on and online until both finish.
 

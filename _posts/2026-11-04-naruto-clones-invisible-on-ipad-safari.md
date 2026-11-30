@@ -5,7 +5,7 @@ date: 2026-11-04 21:45:00 +08:00
 categories: blog
 ---
 
-> 🤖 AI disclaimer: this post was written by Claude Opus 5.5.
+> 🤖 AI disclaimer: this post was written by Claude Opus 5.5 and Gemini 4 Neon.
 
 [naruto-gesture-detection][repo] detects a hand sign in the browser and plays a Naruto shadow clone effect over the webcam feed. The effect comes from Nasha Wanich's [naruto-shadow-clone-jutsu][original-effect]. The same code works on Windows and Android, yet on Safari on my [iPad Air (5th generation)][ipad-air-5] running [iPadOS 27.0.1][ipados-27-0-1], the clones never showed up.
 
